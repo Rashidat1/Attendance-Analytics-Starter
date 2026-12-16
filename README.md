@@ -64,10 +64,28 @@ Thresholds are redefined as dataset medians:
  Model was evaluated with Train/test split and 5-fold cross-validation, using various performance metrics such as accuracy, precision, recall, and F1 score.
 
 # Key Take-Aways
-**Student Engagement Insights**
-<img width="1150" height="666" alt="image" src="https://github.com/user-attachments/assets/0b9dc6d6-2de6-4eba-8bd7-7d1429a73a80" />
 <img width="1079" height="665" alt="image" src="https://github.com/user-attachments/assets/c9d6830c-7725-48d7-9737-56e99deff240" />
-Student Engagement Insights
+**Most Active Days of the Week**
+
+Peak activity: Wednesday (25 sessions), Saturday (23), and Tuesday (23).
+
+Lowest activity: Sunday (12 sessions).
+
+Finding: Midweek and Saturday are optimal for scheduling important sessions. Mondays and Sundays show weaker participation, likely due to start-of-week fatigue and end-of-week disengagement.
+
+<img width="1150" height="666" alt="image" src="https://github.com/user-attachments/assets/0b9dc6d6-2de6-4eba-8bd7-7d1429a73a80" />
+
+**Time-of-Day Trends**
+
+Highest activity: 9 AM and 1 PM (19 sessions each).
+
+Secondary peaks: 8 AM (15) and 10 AM (13).
+
+Decline: After 5 PM, with minimal activity by 8–9 PM.
+
+Finding: Students prefer morning and early afternoon sessions. Evening sessions are less effective.
+
+<img width="1255" height="692" alt="image" src="https://github.com/user-attachments/assets/50d7663f-7d6f-452a-a842-7da19eb32deb" />
 Most top active students are consistently engaged, staying for full sessions.
 
 A small subset attends but leaves early. 
@@ -88,18 +106,8 @@ Hence students were grouped into three categories:
 
       This proves the system can distinguish between mere attendance and true engagement.
 
-## Attendance Patterns
-<img width="1150" height="666" alt="image" src="https://github.com/user-attachments/assets/0b9dc6d6-2de6-4eba-8bd7-7d1429a73a80" />
-Most Active Days of the Week
-
-Peak activity: Wednesday (25 sessions), Saturday (23), and Tuesday (23).
-
-Lowest activity: Sunday (12 sessions).
-
-Finding: Midweek and Saturday are optimal for scheduling important sessions. Mondays and Sundays show weaker participation, likely due to start-of-week fatigue and end-of-week disengagement
-
-<img width="1255" height="692" alt="image" src="https://github.com/user-attachments/assets/50d7663f-7d6f-452a-a842-7da19eb32deb" />
-
+      -Consistently Engaged Students
+      
  
 # Strategic recommendations
 Schedule critical sessions on Wednesday, Tuesday, or Saturday.
