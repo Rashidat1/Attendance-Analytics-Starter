@@ -1,5 +1,7 @@
 # Attendance Analytics Starter
+
 <img width="678" height="381" alt="image" src="https://github.com/user-attachments/assets/40d07c7a-b4f8-4460-9632-2a1882d1034a" />
+
 A practical tool that bridges data science fundamentals with AI-inspired insights, empowering educators to move from raw data to proactive decision-making in virtual classrooms.
 
 # Introduction
@@ -15,6 +17,7 @@ The project addresses the challenge of monitoring and predicting student engagem
 
 The dataset used for training and evaluation is stored in the file df_clean.csv. 
 It consists of students virtual learning logs, such as student_id (Unique identifier for each student), session_id (Unique identifier for each session), join_time and leave_time (Timestamps of attendance) and duration_minutes (Computed session duration).
+
 <img width="915" height="524" alt="image" src="https://github.com/user-attachments/assets/34d1595f-3b37-45cf-b906-9831aa7ca38e" />
 
 
@@ -65,6 +68,7 @@ Thresholds are redefined as dataset medians:
 
 # Key Take-Aways
 <img width="1079" height="665" alt="image" src="https://github.com/user-attachments/assets/c9d6830c-7725-48d7-9737-56e99deff240" />
+
 **Most Active Days of the Week**
 
 Peak activity: Wednesday (25 sessions), Saturday (23), and Tuesday (23).
